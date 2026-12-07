@@ -165,13 +165,16 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   width: 100%;
-  margin-top: auto;
+  margin-top: 0;
   margin-bottom: 8px;
   box-sizing: border-box;
   border-top: 0;
   border-bottom: 0;
   background: transparent;
   z-index: 2;
+  flex: 0 0 auto;
+  isolation: isolate;
+  contain: layout style;
 }
 
 .services-grid::before,
