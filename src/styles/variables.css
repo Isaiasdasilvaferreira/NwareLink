@@ -1,0 +1,18 @@
+:root {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #111827;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --color-ink: #101827;
+  --color-ink-soft: #253247;
+  --color-muted: #68758a;
+  --color-blue: #1767d2;
+  --color-blue-bright: #2f8cff;
+  --color-blue-soft: #eaf3ff;
+  --color-border: #e6ebf2;
+  --color-background: #ffffff;
+  --font-mono: "DM Mono", "SFMono-Regular", Consolas, monospace;
+  --container-width: 1216px;
+  --page-padding: 5.5%;
+}

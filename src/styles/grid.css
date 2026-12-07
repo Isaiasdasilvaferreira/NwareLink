@@ -1,0 +1,6 @@
+.light-grid {
+  background-image:
+    linear-gradient(rgba(23, 103, 210, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 103, 210, .045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
